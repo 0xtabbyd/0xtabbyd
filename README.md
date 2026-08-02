@@ -1,75 +1,47 @@
-## Hi there 👋
+# 👾 0xtabbyd
 
-<!--
-**0xtabbyd/0xtabbyd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Offensive at heart, defensive by trade — going purple
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-``` sh
-┌──────────────────────────────────────────────────┐
-│                                                  │
-│   $ whoami                                       │
-│   0xtabbyd                                       │
-│                                                  │
-│   $ cat about.txt                                │
-│   Offensive at heart, defensive by trade         │
-│   — going purple                                 │
-│                                                  │
-│   Location  : Gunma, Japan                       │
-│   Role      : Infra Engineer / Security          │
-│   Status    : [▓▓▓▓▓▓▓░░░] Leveling up          │
-│                                                  │
-└──────────────────────────────────────────────────┘
+## Intro
 
-$ cat skills.txt
+群馬を拠点に活動するインフラエンジニア。サーバー構築・運用・ネットワーク設計・セキュリティインシデント対応に従事。
 
-[Infrastructure]
-  Linux (AlmaLinux / CentOS / Amazon Linux)
-  Virtualization: Proxmox / Citrix Hypervisor
-  Container: Docker
-  Windows Server / WSUS / Active Directory
-  FortiGate (UTM) / Firewall design
+攻撃者がどう動くかを追うのが好きで、ログから侵入経路を特定し、検証環境で攻撃を再現し、その知識を防御に転換することを実践している。攻撃が好き、でも仕事は防御 — purple teamを目指して修行中。
 
-[Security]
-  Incident investigation & log analysis (Apache)
-  Attack reproduction & root cause analysis
-  WAF rule deployment (Imunify360)
-  CMS vulnerability research (wp2shell / acmailer)
+---
 
-[Cloud & Automation]
-  AWS (Lambda / EventBridge / IAM / CloudWatch)
-  Python (CLI tools / automation / boto3)
+## Projects
 
-[Interests]
-  Offensive security
-  Purple team operations
-  Network architecture
+- 🛠️ **[network-forge](https://github.com/0xtabbyd/network-forge)** — ブラウザだけで動くネットワーク構成図ツール。物理構成図を一度作れば論理・ハイブリッド・VLANビューが自動生成される。インストール不要。
 
-  $ ls -la projects/
+- 🔍 **[incident-casebook](https://github.com/0xtabbyd/incident-casebook)** — 実務で経験したセキュリティインシデントの調査記録。攻撃者の行動追跡・ログ解析・原因特定のプロセスをドキュメント化。
+  - [wp2shell — WordPress認証情報窃取とマルウェア設置の調査](https://github.com/0xtabbyd/incident-casebook/tree/main/wp2shell)
+  - [acmailer — CMS脆弱性を利用したOSコマンドインジェクションの調査](https://github.com/0xtabbyd/incident-casebook/tree/main/acmailer)
 
-drwxr-xr-x  network-designer/
-  └─ Browser-based network diagram tool
-     No install required. One file, 7 views,
-     packet simulation included.
+---
 
-drwxr-xr-x  web-incident-investigation/
-  └─ Real incident analysis docs
-     wp2shell | acmailer | attacker behavior tracing
+## Skills
 
-     $ tail -1 /var/log/growth.log
-
-[2023~] :: Infra engineer — building, migrating, defending
-[2025~] :: Security incidents — investigating, reproducing, patching
-[????~] :: Purple team — offense meets defense
-
-$ _
 ```
+Infrastructure   Linux / Windows Server / Docker / Proxmox / Citrix Hypervisor
+Security         Incident investigation / Log analysis / WAF / Imunify360
+Cloud            AWS (Lambda / EventBridge / IAM / CloudWatch)
+Scripting        Python / Bash
+Network          FortiGate (UTM) / Firewall design / Network architecture
+```
+
+---
+
+## Currently
+
+- 🔨 [network-forge](https://github.com/0xtabbyd/network-forge) を開発中
+- 📖 AWS Solutions Architect Associate を勉強中
+- 🟣 blue から purple へ
+
+---
+
+## Connect
+
+- 🐙 GitHub: [@0xtabbyd](https://github.com/0xtabbyd)
