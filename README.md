@@ -26,7 +26,7 @@
 
 ```
 Infrastructure   Linux / Windows Server / Docker / Proxmox / Citrix Hypervisor
-Security         Incident investigation / Log analysis / WAF / Imunify360
+Security         Incident investigation / Log analysis / WAF
 Cloud            AWS (Lambda / EventBridge / IAM / CloudWatch)
 Scripting        Python / Bash
 Network          FortiGate (UTM) / Firewall design / Network architecture
