@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
+``` sh
 ┌──────────────────────────────────────────────────┐
 │                                                  │
 │   $ whoami                                       │
@@ -72,3 +72,4 @@ drwxr-xr-x  web-incident-investigation/
 [????~] :: Purple team — offense meets defense
 
 $ _
+```
