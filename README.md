@@ -20,6 +20,8 @@
   - [wp2shell — WordPress認証情報窃取とマルウェア設置の調査](https://github.com/0xtabbyd/incident-casebook/tree/main/wp2shell)
   - [acmailer — CMS脆弱性を利用したOSコマンドインジェクションの調査](https://github.com/0xtabbyd/incident-casebook/tree/main/acmailer)
 
+- 📝 **[OpsNotes](https://github.com/0xtabbyd/opsnotes)** — Docker Desktopも管理者権限もない業務PCで動く、コマンドスニペット & Markdownメモ管理ツール。ByteStashとTrilium NotesをDockerで併用していたらメモリ不足になったのがきっかけで、uvだけでPython環境ごと自動セットアップされる軽量構成にした。draw.io連携・世代管理バックアップつき。
+
 ---
 
 ## Skills
